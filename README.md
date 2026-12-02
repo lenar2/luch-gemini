@@ -63,13 +63,13 @@ Start with an inspect-only task:
 
 > Check the status of the server I selected. Do not restart it, change files or run anything outside a bounded diagnostic.
 
-[Extension manifest](gemini-extension.json) · [Baseline instructions](GEMINI.md) · [Technical setup](https://luch.lenarsalimov.ru/docs/get-started/)
+[Extension manifest](gemini-extension.json) · [Baseline instructions](GEMINI.md) · [Technical setup](https://luchone.com/docs/get-started/)
 
 ## Keep operations deliberate
 
 The server target is explicit. Diagnostics are bounded. A restart, deployment, firewall change or other consequential operation is a separate decision, not an automatic next step.
 
-I already use LUCH for real work in my connected environment. Public extension source is available to inspect; service access and account authorization are separate from installation. See [service status](https://luch.lenarsalimov.ru/en/status/) or [support](https://luch.lenarsalimov.ru/support/).
+I already use LUCH for real work in my connected environment. Public extension source is available to inspect; service access and account authorization are separate from installation. See [service status](https://luchone.com/en/status/) or [support](https://luchone.com/support/).
 
 <details><summary>For developers and reviewers</summary>
 
